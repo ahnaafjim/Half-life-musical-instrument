@@ -4,7 +4,7 @@ Item,Qty,Supplier,Cost/item,Total Cost,link
 0.1u,20,YAGEO(国巨),$0.02,$0.40,https://www.lcsc.com/product-detail/C49678.html?s_z=n_q_C49678&globalKeyword=C49678
 0.022uF,50,CCTC(三环),$0.01,$0.50,https://www.lcsc.com/product-detail/C380305.html?s_z=n_q_C380305&globalKeyword=C380305
 0.047uF,50,YAGEO(国巨),$0.01,$0.50,https://www.lcsc.com/product-detail/C107093.html?s_z=n_q_C107093%2509&globalKeyword=C107093%2509
-10uF,20,AISHI(艾华集团),$0.02,$0.40,
+10uF,20,Chengx,$0.02,$0.40,https://www.lcsc.com/product-detail/C78759.html?s_z=n_q_C78759&globalKeyword=C78759
 PJ-320D,10,SHOU HAN(首韩),$0.05,$0.50,
 1N5819_C49318088,20,luJing(鲁晶),$0.02,$0.40,
 DC-005-25A,5,韩国韩荣,$0.16,$0.80,
